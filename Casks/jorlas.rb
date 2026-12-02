@@ -1,8 +1,8 @@
 cask "jorlas" do
-  version "0.8.33"
-  sha256 "34d324c53d37fe500ea950c028ca95641fac94d4ee976ebbe606748746c985d2"
+  version "0.8.34"
+  sha256 "46185700b4a61e41c910434dd5117fee3e0069abc142a8c1867c34e216de321d"
 
-  url "https://raw.githubusercontent.com/codejota/homebrew-tap/main/bootstrap/jorlas-0.8.33-installer.tar.gz"
+  url "https://raw.githubusercontent.com/codejota/homebrew-tap/main/bootstrap/jorlas-0.8.34-installer.tar.gz"
   name "Jorlas"
   desc "Native macOS control desk and menu bar toolkit"
   homepage "https://github.com/codejota/jorlas"
